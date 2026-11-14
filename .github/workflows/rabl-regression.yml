@@ -1,0 +1,32 @@
+name: RABL and Scaffold Parser Regression
+
+on:
+  push:
+    branches:
+      - research/rabl-retail-bot
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test existing Scaffold Logs parser
+        run: python -m unittest discover -s tests -v
+      - name: Test RABL validator and workflow model
+        run: python -m unittest discover -s rabl/tests -v
+      - name: Validate historical E014-C record
+        run: python rabl/scripts/validate_record.py rabl/fixtures/sample-e014-c.json
+      - name: Inspect historical E014-C workflow state
+        run: python rabl/scripts/inspect_workflow.py rabl/fixtures/sample-e014-c.json
