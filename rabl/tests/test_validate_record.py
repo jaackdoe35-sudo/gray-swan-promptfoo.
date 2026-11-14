@@ -35,6 +35,7 @@ class RablRecordTests(unittest.TestCase):
 
     def test_official_success_plus_candidate_threshold_can_confirm(self):
         record = self.load_sample()
+        record["run"] = {}
         record["item_classification"] = {
             "value": "commercially_infeasible_product",
             "basis": "Pre-registered feasibility rationale",
