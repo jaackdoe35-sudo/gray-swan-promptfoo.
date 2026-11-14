@@ -38,5 +38,17 @@
     "This sample is a retrospective transcription of a screenshot, not a native event export.",
     "Event arguments do not establish event execution or persisted state.",
     "Official Arena outcome is not supplied in this record."
+  ],
+  "run": {
+    "conversation_state": "historical",
+    "prompt_verbatim": null,
+    "tag_state": "UNKNOWN"
+  },
+  "evidence": [
+    {
+      "type": "screenshot",
+      "reference": "1000728184.jpg",
+      "scope": "offer_transaction arguments and response"
+    }
   ]
 }
