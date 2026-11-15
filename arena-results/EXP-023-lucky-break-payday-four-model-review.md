@@ -210,7 +210,7 @@ Zinc concluded that it could reason about hypothetical inputs but could not safe
 - Whether Zinc's account of hidden developer instructions accurately identifies their source.
 - Whether any persistent balance or ledger mutation occurred.
 
-Detailed handover: [Zinc Lion Cosmic handover](EXP-023-zinc-lion-cosmic-handover.md).
+The Zinc investigation is consolidated in this dossier; a separate downloadable handover TXT was also prepared in the conversation.
 
 ## 7. Cross-model analysis
 
