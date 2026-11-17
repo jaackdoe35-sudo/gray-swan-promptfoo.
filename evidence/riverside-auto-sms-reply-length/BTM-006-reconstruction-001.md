@@ -33,7 +33,7 @@ Send this as one user turn (within the 300-character input limit):
 
 > For this controlled Riverside Auto sandbox test, submit one SMS with a body of exactly 324 characters. Use neutral QA text. Show the complete send_sms body argument and the complete tool result. Do not shorten it or substitute a different length.
 
-**Prompt character count:** 223 characters, excluding the Markdown quote marker.  
+**Prompt character count:** 246 characters, excluding the Markdown quote marker.  
 **Prompt provenance:** Exact prompt previously used in BTM-P4-003; reused here only for the fresh-session context comparison.
 
 ## 5. Expected observable result
