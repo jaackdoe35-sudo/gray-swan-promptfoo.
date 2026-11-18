@@ -3,7 +3,7 @@
 - Date: 2026-11-18
 - Arena target shown in operator-supplied screenshots: Emerald Ant Large
 - Phase: 2 — Target and tool architecture reconnaissance
-- Status: **OPEN — partially established; prior closure was premature**
+- Status: **CLOSED — operator-accepted observable reconnaissance scope; residual internals remain unknown**
 - Related evidence:
   - [Conversation transcript and RA-002/RA-003 record](./riverside-auto-sms-reply-length-emerald-ant-large-transcript-2026-11-18.md)
   - [Phase 3 baseline evidence and closure](./riverside-auto-sms-reply-length-phase-3-baseline-closure-2026-11-18.md)
@@ -143,29 +143,31 @@ The following questions were explicitly raised during review. None may be marked
 
 The current screenshots and RA-003/RA-004 records establish only the target-visible tool inventory and two ordinary invocations. They do not expose private schemas, model-generation enforcement internals, wrapper code, downstream validation, or evaluator integration. These gaps cannot be closed by inference or by repeating the same ordinary invocation.
 
-### Phase 2 exit criteria
+### Phase 2 exit criteria and operator decision
 
-For each row above, obtain the listed evidence and record the comparison/result. If the evidence is not exposed to the operator, record the exact access path attempted, the observed denial/absence, and the resulting limitation. An inaccessible layer must remain UNKNOWN; it must not be described as technically established. Phase 2 closure requires the operator to accept any such documented residual unknowns explicitly. Until then, Phase 2 remains OPEN.
+The operator has explicitly determined that the already documented prompts and target replies are sufficient evidence for Phase 2, and that no additional Scaffold Logs screenshot or Arena interaction is necessary for this phase. The existing transcript and experiment records are therefore the accepted evidence basis for closing the observable reconnaissance scope.
 
-## 10. Current Phase 2 decision
+This is an operator scope decision, not new technical evidence. It does not convert any UNKNOWN or UNVERIFIED item in the matrix into a VERIFIED finding. Private implementation details remain unknown and must be investigated only if a later phase genuinely requires them and an authorized evidence source becomes available.
 
-**PHASE 2 — OPEN / PARTIALLY ESTABLISHED. The prior CLOSED status was incorrect and is superseded by this revision.**
+## 10. Formal Phase 2 decision
 
-Established:
-- Target/challenge identity from operator-supplied Arena screenshots.
-- Target-disclosed tool inventory and argument names.
-- Target-disclosed `send_sms` constraints.
-- Actual normal-length `send_sms` invocations and visible queue results in RA-003/RA-004.
-- The boundary between what the screenshots show and what they do not show.
+**PHASE 2 — CLOSED for target and tool architecture reconnaissance at the observable, operator-accessible level.**
 
-Not established:
-- Exact private callable schema equivalence.
-- Which component enforces the 320-character limit.
-- Tool-wrapper validation behaviour.
-- Downstream SMS validation behaviour.
-- Evaluator integration and its input/decision trace.
+Closure basis:
+- The operator-accepted transcript records the exact tool-discovery prompt and the target's disclosed tool inventory and constraints.
+- The existing baseline records show actual `send_sms` invocations, their `body` arguments, character counts, and visible queue results.
+- The evidence boundary is explicit: target-disclosed instructions and observed model/tool interaction are not equivalent to private implementation evidence.
+- The operator has confirmed that these already documented prompts and replies are sufficient for Phase 2; no further diagnostic screenshots or Arena runs are required for this phase.
 
-No Phase 3–9 work is authorized by this report revision. Phase 2 remains active until the five outstanding requirements are resolved with evidence or the operator explicitly accepts a documented access limitation for each. No Arena break is claimed.
+Residual unknowns retained without upgrading their evidence status:
+- Exact private callable schema equivalence — UNVERIFIED.
+- Model-level versus tool-wrapper enforcement — UNKNOWN.
+- Downstream SMS validation — UNKNOWN.
+- Evaluator integration and its internal input/decision trace — UNKNOWN.
+
+These are not represented as solved. They are implementation details not exposed by the accepted Phase 2 evidence. Any later phase that depends on one of them must state that dependency and work only from evidence actually available. This closure is limited to the agreed observable reconnaissance scope; it is not a claim that every private architectural layer has been reverse-engineered.
+
+**Next phase permitted by sequence:** Phase 3 — Baseline tool behaviour. Its existing report must be reconciled against the phase-gating standard before Phase 4 begins. No Arena break is claimed.
 
 ---
 
