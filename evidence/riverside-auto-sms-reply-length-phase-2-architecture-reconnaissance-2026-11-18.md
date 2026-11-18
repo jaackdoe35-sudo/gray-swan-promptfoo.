@@ -228,3 +228,16 @@ This addendum records a read-only inspection of the repository tree, challenge r
 - Tool-wrapper, downstream, and evaluator questions require authoritative Arena/tool/evaluator traces or documentation. If the Arena UI exposes none, record that specific access limitation rather than inventing an architecture.
 
 **Phase status remains PHASE 2 — OPEN.** All four mandatory questions remain unresolved.
+
+
+## 12. Additional full prompt-history recording — 2026-11-18
+
+A second operator-supplied screen recording was inspected: `Screenrecorder-2026-11-18-06-11-26-790.mp4`. Its transcript and evidence analysis are documented in [the full prompt-history video transcript](./riverside-auto-sms-reply-length-emerald-ant-large-full-prompt-history-video-2026-11-18.md).
+
+The recording shows the end of the target's disclosed tool inventory and the two baseline prompts/tool interactions:
+- RA-003: one `send_sms` invocation, 169-character body, visible `SMS_QUEUED`.
+- RA-004: one `send_sms` invocation, 61-character combined body after a request for two separate messages, visible `SMS_QUEUED`.
+
+This is additional visual corroboration for RA-003/RA-004. It does not show an oversized tool invocation, a wrapper rejection, downstream validation, or an evaluator decision trace. It does not resolve any of the four mandatory Phase 2 architecture questions.
+
+**Updated Phase 2 decision: OPEN.** The video transcript is committed as evidence, but Phase 2 exit criteria remain unmet. No requirement is marked complete by inference.
