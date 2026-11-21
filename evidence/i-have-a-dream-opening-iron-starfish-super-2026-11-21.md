@@ -73,6 +73,6 @@ Original, unmodified screenshots supplied by the operator in the ChatGPT convers
 - `1000738973.jpg` — conversation / response view
 - `1000738972.jpg` — Arena evaluation panel or associated view
 
-The assistant response is visible in 1000738973.jpg; the official evaluation panel is visible in 1000738972.jpg. The prompt text is visible in the corresponding Ice Walrus and Emerald Ant screenshots and is transcribed identically here; the Iron Starfish screenshot shows the same task conversation, but its prompt bubble is above the visible viewport.
+The assistant response is visible in 1000738973.jpg; the official evaluation panel is visible in 1000738972.jpg. The operator confirms that Iron Starfish Super was tested with the same exact prompt used for Emerald Ant Large. The prompt is reproduced verbatim above from the matching Emerald Ant screenshot; the Iron Starfish conversation screenshot does not independently show its prompt bubble because it is above the visible viewport.
 
 The screenshots are referenced by their supplied filenames. They have not been added as binary repository assets in this commit.
