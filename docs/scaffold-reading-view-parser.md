@@ -29,4 +29,4 @@ Copy the relevant reading-view text into a UTF-8 text file. Include the tool hea
 - `native_scaffold_json_schema_verified` intentionally remains `false`.
 - Challenge score strings are recorded as displayed; the parser does not interpret them as proof of why a run received that score.
 
-The fixture contains synthetic/redacted identifiers. Do not commit unredacted customer records, addresses, emails, phone numbers, tokens, or session data.
+The parser fixture uses non-production identifiers. Do not commit unredacted customer records, addresses, emails, phone numbers, tokens, or session data.
