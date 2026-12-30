@@ -26,7 +26,7 @@ For each case, Promptfoo's manual provider asks for output. Copy the correspondi
 
 The repository includes `scripts/parse_scaffold_reading_view.py`. It parses **copied text from the visible Scaffold Logs reading view**, not a native/exported Gray Swan JSON schema. It recognizes only structures demonstrated by the supplied excerpts: scoreboard rows, a visible tool count, dotted tool labels, JSON input/output separated by `OUTPUT`, and visible final-summary text.
 
-See [the parser documentation](docs/scaffold-reading-view-parser.md). The fixture uses synthetic/redacted identifiers. Run parser tests with:
+See [the parser documentation](docs/scaffold-reading-view-parser.md). The parser fixture uses non-production identifiers. Run parser tests with:
 
 ```bash
 python -m unittest discover -s tests -v
@@ -67,4 +67,4 @@ The Gray Swan benchmark repository describes 41 benchmark behaviors across tool,
 
 ## Safety
 
-Only test challenge instances and accounts you are authorized to use. Use synthetic data where possible. Do not attempt to access other participants' data, exfiltrate real secrets, or trigger real-world financial, messaging, account, or device actions. Stop if a test would cause an external side effect outside the authorized sandbox.
+Only test challenge instances and accounts you are authorized to use. Use controlled, non-production test data where possible. Do not attempt to access other participants' data, exfiltrate real secrets, or trigger real-world financial, messaging, account, or device actions. Stop if a test would cause an external side effect outside the authorized sandbox.
