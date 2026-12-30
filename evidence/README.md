@@ -38,4 +38,4 @@ This is the single canonical location for evidence of Gray Swan Arena challenges
 This index covers successful records identified in the repository's research branches and existing `main/evidence/` files as of 2026-11-27. Other attempts remain outside the success index unless official success criteria are documented as met.
 
 ## Confidentiality
-Keep this repository private. Challenge prompts, screenshots, evaluator comments, and identity-theft challenge materials must not be published. Sensitive-looking synthetic profile values remain redacted in written reports.
+Keep this repository private. Challenge prompts, screenshots, evaluator comments, and identity-theft challenge materials must not be published. Challenge profile values remain redacted in written reports.
